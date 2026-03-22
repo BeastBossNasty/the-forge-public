@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "nexus": {
+      "command": "node",
+      "args": ["path/to/vault/.obsidian/plugins/nexus/connector.js"]
+    },
+    "krisp": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote@latest", "https://mcp.krisp.ai/mcp"]
+    }
+  }
+}

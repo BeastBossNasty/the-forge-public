@@ -1,0 +1,31 @@
+{
+  "paths": {
+    "vaultRoot": "vault",
+    "krispInbox": "vault/_forge/krisp-inbox",
+    "unclassified": "vault/_forge/krisp-inbox/unclassified",
+    "agencyMeetings": "vault/_agency/meetings",
+    "aiBroTime": "vault/_agency/meetings/ai-bro-time"
+  },
+  "excludedAttendees": ["your-name"],
+  "floaterAttendees": [],
+  "internalOnly": ["team-member-1", "team-member-2"],
+  "stakeholders": {
+    "example-contact": {
+      "client": "sandbox",
+      "role": "Head of Marketing",
+      "aliases": []
+    }
+  },
+  "voltageAMs": {},
+  "specialRouting": {
+    "aiBroTime": {
+      "description": "1-on-1 calls between specific team members -- routed to subfolder",
+      "path": "vault/_agency/meetings/ai-bro-time",
+      "rule": "speakers_exact_match",
+      "speakers": ["your-name", "partner-name"]
+    }
+  },
+  "clientAliases": {
+    "sandbox": ["sandbox", "test"]
+  }
+}

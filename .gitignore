@@ -1,0 +1,30 @@
+# Credentials
+.env
+.mcp.json
+
+# Node
+node_modules/
+package-lock.json
+
+# Vault client data (only sandbox included in public repo)
+vault/_clients/*/
+!vault/_clients/_sandbox/
+
+# Ad creative projects and exports (contain client assets)
+tools/ad-creative-studio/projects/
+tools/ad-creative-studio/exports/
+
+# Obsidian internals
+vault/.obsidian/
+vault/.nexus/
+vault/.conversations/
+vault/.workspaces/
+vault/.workspaces-archived/
+
+# Claude Code local settings
+.claude/settings.local.json
+.claude/memory/
+
+# OS
+.DS_Store
+Thumbs.db
